@@ -13,7 +13,26 @@
 I'm **Raymond Thuranira Gitonga**, a technology enthusiast and software developer passionate about building meaningful digital experiences.
 
 I enjoy transforming ideas into functional applications, exploring emerging technologies, and developing solutions that solve real-world problems.
+---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rayoystarr275-cell&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayoystarr275-cell&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 💻 Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,supabase,postgres,git,github,vscode,vercel" />
+</p>
+
+---
+
+<p align="center">
+  **NO KODESPHEX | Building Ideas Into Digital Solutions**
+</p>
 - 💻 Interested in Full-Stack Web Development
 - 🤖 Exploring Artificial Intelligence and Automation
 - 🎨 Interested in UI/UX and Digital Product Design
